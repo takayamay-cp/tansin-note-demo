@@ -1,0 +1,27 @@
+# 決算短信自動取得パイプライン — 依存パッケージ
+# pip install -r requirements.txt
+
+# Anthropic Claude API（非デモ版の記事生成・ファクトチェックで使用）
+anthropic>=0.25.0
+
+# 環境変数読み込み
+python-dotenv>=1.0.0
+
+# HTTP クライアント
+requests>=2.31.0
+
+# PDF テキスト抽出（EDINET 日本株用）
+pdfplumber>=0.10.0
+
+# RSS フィード解析
+feedparser>=6.0.0
+
+# HTML パーサー（SEC EDGAR 米国株用）
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# 時価総額・為替レート取得（時価総額上位フィルタリング用）
+yfinance>=0.2.40
+
+# YAML 設定ファイル読み込み（watchlist.yaml）
+pyyaml>=6.0.0

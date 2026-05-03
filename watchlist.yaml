@@ -1,0 +1,280 @@
+# ================================================================
+# 決算サマリー監視銘柄リスト
+# ================================================================
+# 【EDINET コード確認方法】
+#   EDINET検索: https://disclosure2.edinet-fsa.go.jp/
+#   または IRBANK: https://irbank.net/ で銘柄名検索
+#
+# 【CIK 確認方法】
+#   SEC EDGAR: https://www.sec.gov/cgi-bin/browse-edgar?company=&CIK=TICKER
+#
+# ※ 以下はサンプルデータです。実際に使用する場合は各自で確認・更新してください。
+# ================================================================
+
+japan:
+  - edinet_code: "E02144"
+    ticker: "7203"
+    name_ja: "トヨタ自動車"
+
+  - edinet_code: "E04425"
+    ticker: "6758"
+    name_ja: "ソニーグループ"
+
+  - edinet_code: "E00776"
+    ticker: "4063"
+    name_ja: "信越化学工業"
+
+  - edinet_code: "E01086"
+    ticker: "5108"
+    name_ja: "ブリヂストン"
+
+  - edinet_code: "E01225"
+    ticker: "5401"
+    name_ja: "日本製鉄"
+
+  - edinet_code: "E01570"
+    ticker: "6367"
+    name_ja: "ダイキン工業"
+
+  - edinet_code: "E01737"
+    ticker: "6501"
+    name_ja: "日立製作所"
+
+  - edinet_code: "E01766"
+    ticker: "6702"
+    name_ja: "富士通"
+
+  - edinet_code: "E01772"
+    ticker: "6752"
+    name_ja: "パナソニックホールディングス"
+
+  - edinet_code: "E01780"
+    ticker: "6762"
+    name_ja: "TDK"
+
+  - edinet_code: "E01946"
+    ticker: "6861"
+    name_ja: "キーエンス"
+
+  - edinet_code: "E02166"
+    ticker: "7267"
+    name_ja: "本田技研工業"
+
+  - edinet_code: "E02367"
+    ticker: "7974"
+    name_ja: "任天堂"
+
+  - edinet_code: "E03217"
+    ticker: "9983"
+    name_ja: "ファーストリテイリング"
+
+  - edinet_code: "E04430"
+    ticker: "9432"
+    name_ja: "日本電信電話（NTT）"
+
+  - edinet_code: "E07801"
+    ticker: "6098"
+    name_ja: "リクルートホールディングス"
+
+
+us:
+  # S&P500 主要銘柄（CIKはSEC EDGAR公式データを参照）
+  - cik: "0000320193"
+    ticker: "AAPL"
+    name_ja: "アップル"
+
+  - cik: "0000789019"
+    ticker: "MSFT"
+    name_ja: "マイクロソフト"
+
+  - cik: "0001045810"
+    ticker: "NVDA"
+    name_ja: "エヌビディア"
+
+  - cik: "0001018724"
+    ticker: "AMZN"
+    name_ja: "アマゾン・ドット・コム"
+
+  - cik: "0001652044"
+    ticker: "GOOGL"
+    name_ja: "アルファベット（Google）"
+
+  - cik: "0001326801"
+    ticker: "META"
+    name_ja: "メタ・プラットフォームズ"
+
+  - cik: "0001318605"
+    ticker: "TSLA"
+    name_ja: "テスラ"
+
+  - cik: "0001067983"
+    ticker: "BRK-B"
+    name_ja: "バークシャー・ハサウェイ"
+
+  - cik: "0001730168"
+    ticker: "AVGO"
+    name_ja: "ブロードコム"
+
+  - cik: "0000059478"
+    ticker: "LLY"
+    name_ja: "イーライ・リリー"
+
+  - cik: "0000019617"
+    ticker: "JPM"
+    name_ja: "JPモルガン・チェース"
+
+  - cik: "0001403161"
+    ticker: "V"
+    name_ja: "ビザ"
+
+  - cik: "0000731766"
+    ticker: "UNH"
+    name_ja: "ユナイテッドヘルス"
+
+  - cik: "0000034088"
+    ticker: "XOM"
+    name_ja: "エクソンモービル"
+
+  - cik: "0001141391"
+    ticker: "MA"
+    name_ja: "マスターカード"
+
+  - cik: "0000909832"
+    ticker: "COST"
+    name_ja: "コストコ"
+
+  - cik: "0000354950"
+    ticker: "HD"
+    name_ja: "ホーム・デポ"
+
+  - cik: "0000080424"
+    ticker: "PG"
+    name_ja: "プロクター・アンド・ギャンブル"
+
+  - cik: "0000200406"
+    ticker: "JNJ"
+    name_ja: "ジョンソン・エンド・ジョンソン"
+
+  - cik: "0001551152"
+    ticker: "ABBV"
+    name_ja: "アッヴィ"
+
+  - cik: "0000070858"
+    ticker: "BAC"
+    name_ja: "バンク・オブ・アメリカ"
+
+  - cik: "0000104169"
+    ticker: "WMT"
+    name_ja: "ウォルマート"
+
+  - cik: "0000310158"
+    ticker: "MRK"
+    name_ja: "メルク"
+
+  - cik: "0001065280"
+    ticker: "NFLX"
+    name_ja: "ネットフリックス"
+
+  - cik: "0001108524"
+    ticker: "CRM"
+    name_ja: "セールスフォース"
+
+  - cik: "0000002488"
+    ticker: "AMD"
+    name_ja: "アドバンスト・マイクロ・デバイセズ"
+
+  - cik: "0001341439"
+    ticker: "ORCL"
+    name_ja: "オラクル"
+
+  - cik: "0000021344"
+    ticker: "KO"
+    name_ja: "コカ・コーラ"
+
+  - cik: "0000077476"
+    ticker: "PEP"
+    name_ja: "ペプシコ"
+
+  - cik: "0000097745"
+    ticker: "TMO"
+    name_ja: "サーモ・フィッシャー・サイエンティフィック"
+
+  - cik: "0000001800"
+    ticker: "ABT"
+    name_ja: "アボット・ラボラトリーズ"
+
+  - cik: "0000858877"
+    ticker: "CSCO"
+    name_ja: "シスコシステムズ"
+
+  - cik: "0001467373"
+    ticker: "ACN"
+    name_ja: "アクセンチュア"
+
+  - cik: "0001707925"
+    ticker: "LIN"
+    name_ja: "リンデ"
+
+  - cik: "0000063908"
+    ticker: "MCD"
+    name_ja: "マクドナルド"
+
+  - cik: "0001744489"
+    ticker: "DIS"
+    name_ja: "ウォルト・ディズニー"
+
+  - cik: "0000097476"
+    ticker: "TXN"
+    name_ja: "テキサス・インスツルメンツ"
+
+  - cik: "0000051143"
+    ticker: "IBM"
+    name_ja: "IBM"
+
+  - cik: "0000886982"
+    ticker: "GS"
+    name_ja: "ゴールドマン・サックス"
+
+  - cik: "0000018230"
+    ticker: "CAT"
+    name_ja: "キャタピラー"
+
+  - cik: "0000318154"
+    ticker: "AMGN"
+    name_ja: "アムジェン"
+
+  - cik: "0001075531"
+    ticker: "BKNG"
+    name_ja: "ブッキング・ホールディングス"
+
+  - cik: "0000829224"
+    ticker: "SBUX"
+    name_ja: "スターバックス"
+
+  - cik: "0001373715"
+    ticker: "NOW"
+    name_ja: "サービスナウ"
+
+  - cik: "0000896878"
+    ticker: "INTU"
+    name_ja: "イントゥイット"
+
+  - cik: "0000101829"
+    ticker: "RTX"
+    name_ja: "RTX（レイセオン・テクノロジーズ）"
+
+  - cik: "0000064040"
+    ticker: "SPGI"
+    name_ja: "S&Pグローバル"
+
+  - cik: "0001364742"
+    ticker: "BLK"
+    name_ja: "ブラックロック"
+
+  - cik: "0000078003"
+    ticker: "PFE"
+    name_ja: "ファイザー"
+
+  - cik: "0000732717"
+    ticker: "T"
+    name_ja: "AT&T"
